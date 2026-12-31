@@ -1,0 +1,11 @@
+# generated or downloaded media (rebuilt by the skill)
+*.mp3
+*.mp4
+*.wav
+quran-audio/*.png
+*.skill
+# never commit
+.env
+.env.*
+node_modules/
+__pycache__/

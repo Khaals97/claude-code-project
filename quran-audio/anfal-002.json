@@ -1,0 +1,70 @@
+{
+ "surah": "الأنفال",
+ "ayah": 2,
+ "phrases": [
+  "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ",
+  "وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَٰتُهُۥ زَادَتْهُمْ إِيمَٰنࣰا",
+  "وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ"
+ ],
+ "basmala": {
+  "audio": "/home/user/claude-code-project/quran-audio/dosari-001001.mp3",
+  "start": 0.2,
+  "end": 3.3
+ },
+ "passes": [
+  {
+   "audio": "/home/user/claude-code-project/quran-audio/dosari-008002.mp3",
+   "start": 0,
+   "end": 21.76,
+   "phrases": [
+    [
+     0,
+     6.75
+    ],
+    [
+     6.8,
+     17.35
+    ],
+    [
+     17.4,
+     21.7
+    ]
+   ],
+   "label": "المرة الأولى: القارئ ياسر الدوسري"
+  },
+  {
+   "audio": "/home/user/claude-code-project/quran-audio/anfal-002-x2.mp3",
+   "start": 2.49,
+   "end": 15.56,
+   "phrases": [
+    [
+     2.49,
+     7.95
+    ],
+    [
+     8.0,
+     12.72
+    ],
+    [
+     12.76,
+     15.5
+    ]
+   ],
+   "label": "المرة الثانية: ردّد مع القارئ"
+  }
+ ],
+ "outro": {
+  "audio": "/home/user/claude-code-project/quran-audio/anfal-002-outro.mp3",
+  "start": 0,
+  "end": 4.32,
+  "name": [
+   0,
+   2.6
+  ],
+  "sadaqa": [
+   2.9,
+   4.32
+  ]
+ },
+ "out": "/home/user/claude-code-project/quran-audio/anfal-002-dosari-kha.mp4"
+}
