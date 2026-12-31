@@ -1,0 +1,77 @@
+{
+ "surah": "الروم",
+ "ayah": 60,
+ "phrases": [
+  "فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّۭ ۖ",
+  "وَلَا يَسْتَخِفَّنَّكَ ٱلَّذِينَ لَا يُوقِنُونَ"
+ ],
+ "basmala": {
+  "audio": "/home/user/claude-code-project/quran-audio/dosari-001001.mp3",
+  "start": 0.2,
+  "end": 3.3
+ },
+ "passes": [
+  {
+   "audio": "/home/user/claude-code-project/quran-audio/dosari-030060.mp3",
+   "start": 0,
+   "end": 14.78,
+   "phrases": [
+    [
+     0,
+     5.35
+    ],
+    [
+     5.4,
+     14.7
+    ]
+   ],
+   "label": "المرة الأولى: القارئ ياسر الدوسري"
+  },
+  {
+   "audio": "/home/user/claude-code-project/quran-audio/rum-060-mine.mp3",
+   "start": 0,
+   "end": 6.72,
+   "phrases": [
+    [
+     0,
+     3.36
+    ],
+    [
+     3.4,
+     6.65
+    ]
+   ],
+   "label": "المرة الثانية: ردّد مع القارئ"
+  },
+  {
+   "audio": "/home/user/claude-code-project/quran-audio/rum-060-mine.mp3",
+   "start": 0,
+   "end": 6.72,
+   "phrases": [
+    [
+     0,
+     3.36
+    ],
+    [
+     3.4,
+     6.65
+    ]
+   ],
+   "label": "المرة الثالثة: ردّد مرة أخرى"
+  }
+ ],
+ "outro": {
+  "audio": "/home/user/claude-code-project/quran-audio/rum-060-outro.mp3",
+  "start": 0,
+  "end": 4.4,
+  "name": [
+   0,
+   2.7
+  ],
+  "sadaqa": [
+   2.95,
+   4.4
+  ]
+ },
+ "out": "/home/user/claude-code-project/quran-audio/rum-060.mp4"
+}

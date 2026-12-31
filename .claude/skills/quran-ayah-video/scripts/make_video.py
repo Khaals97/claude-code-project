@@ -15,7 +15,8 @@ num = str(c['ayah']).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩
 def fix(s):
     # Tanzil marks sequential tanween with a small meem that this font draws literally
     for a, b in (('\u064b', '\u08f0'), ('\u064c', '\u08f1'), ('\u064d', '\u08f2')):
-        s = s.replace(a + '\u06ed', b)
+        s = re.sub(a + '(\u0651?)\u06ed', b + r'\1', s)  # a shadda may sit between them
+    s = re.sub(' (?=[\u06d6-\u06dc])', '', s)  # pause marks belong to the word before
     # give a dagger alef its own seat so it does not collide with neighbouring marks
     return re.sub('([بتثجحخسشصضطظعغفقكلمنهيئ]\u064e)\u0670(?=[\u0621-\u064a])', '\\1\u0640\u0670', s)
 
